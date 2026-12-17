@@ -5,12 +5,9 @@
     "name": "釣魚模擬器",
     "description": "《釣魚模擬器》是一款專為 Xiaomi Vela 穿戴裝置打造的體感垂釣快應用，動態適配小米手環 8/9/10、Pro 及圓屏手錶。透過加速度感測器，輕甩手腕即可拋竿，感受咬鉤震動後快速上提收線，並提供按鍵模式隨時暢玩。遊戲內建 18 種魚類與普通、稀有、史詩、傳說、神話五大稀有度，完整記錄圖鑑與重量。你可在商店一鍵賣魚換取金幣，升級 6 階魚竿提升拉線力道與魚價加成，解鎖並釣起深海神話巨物！",
     "preview": [
-      "media/preview_01_band10_home.png",
-      "media/preview_02_band10_caught.png",
-      "media/preview_03_band10_shop_sell.png",
-      "media/preview_04_band10_shop_rods.png",
-      "media/preview_05_band10_dex.png",
-      "media/preview_06_bandpro_multi.png"
+      "media/preview.webp",
+      "media/band10_home.png",
+      "media/bandpro_home.png"
     ],
     "icon": "media/icon_192x192.png",
     "cover": "media/cover_1200x800.png",
